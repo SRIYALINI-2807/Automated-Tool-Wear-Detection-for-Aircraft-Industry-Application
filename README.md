@@ -1,0 +1,1 @@
+# Automated-Tool-Wear-Detection-for-Aircraft-Industry-Application
